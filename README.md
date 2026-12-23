@@ -67,3 +67,7 @@ Location display normalization follows eBird/alerts/parser.js for redundant Engl
 
 ## Incremental checklist sync
 The private same-origin POST `/api/sync-checklist` accepts one verified checklist snapshot with official eBird taxon codes. Existing records are updated by Submission ID; matching snapshots are skipped. Coordinates and region are retained from the same known location, otherwise left unknown until ZIP refresh. No CORS or public write token is added. eBirdScripts can relay via an authenticated dashboard tab using its private userscript storage. CSV exports do not contain a verified observer identifier in the examined schema; a low checklist-ID overlap triggers a merge confirmation, not an identity assertion.
+
+## License
+
+The original software and documentation authored for this repository are licensed under the [MIT License](LICENSE). Third-party code, dependencies, models, datasets, taxonomic data, images, media, tutorial materials, and other content retain their own licenses and are not relicensed by this notice. User content, private records, credentials and personal data are not included in this license grant.
