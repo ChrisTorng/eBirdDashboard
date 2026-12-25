@@ -1,5 +1,9 @@
 # eBird Dashboard
 
+<img src="docs/project-preview.webp" width="360" alt="Project preview" />
+
+使用 16 張虛構鳥單與 8 種鳥的實際本機預覽。
+
 個人賞鳥紀錄儀表板，以 eBird 官方分類名錄統計鳥種與個體數、依日期／清單／區域／地點篩選。繁體中文、手機優先；GitHub Pages 前端、Cloudflare Worker／D1 API。
 
 ## 使用
